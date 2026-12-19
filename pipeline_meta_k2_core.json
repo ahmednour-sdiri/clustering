@@ -1,0 +1,15 @@
+{
+  "ref_date": "2014-06-29",
+  "min_income": 10000.0,
+  "max_income": 160000.0,
+  "income_weight": 1.0,
+  "clip_p995": {
+    "Income": 98777.0,
+    "Total_Spent": 2279.34
+  },
+  "selected_features": [
+    "Income",
+    "Total_Spent",
+    "Total_Purchases"
+  ]
+}
